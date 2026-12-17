@@ -2,7 +2,8 @@
 
 [English](README.md) | **简体中文**
 
-用于 **MoonVM** VPS 的动态 IP 一键切换工具，基于 **Cloudflare Workers**。
+用于 **[MoonVM](https://store.moonvm.com/aff.php?aff=639
+)** VPS 的动态 IP 一键切换工具，基于 **Cloudflare Workers**。
 
 由于 MoonVM 旧版 `ddns.php` 换 IP 接口已失效，并切换为受 CSRF 保护的 WHMCS 客户中心接口（`csrf-token.php` + `api.php?action=net-reallocate`），本项目通过 Cloudflare 免费服务自动化完成会话持久化、CSRF Token 获取、触发换 IP 及后台状态轮询。
 <img width="602" height="425" alt="2026-12-17_134140" src="https://github.com/user-attachments/assets/c6e15583-626e-43de-8031-1fd43c8cf2b4" />
