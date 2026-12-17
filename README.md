@@ -2,7 +2,8 @@
 
 **English** | [简体中文](README_CN.md)
 
-A one-click dynamic IP reallocation tool for **MoonVM** VPS instances, based on **Cloudflare Workers**.
+A one-click dynamic IP reallocation tool for **[MoonVM](https://store.moonvm.com/aff.php?aff=639
+)** VPS instances, based on **Cloudflare Workers**.
 
 Because MoonVM's legacy `ddns.php` IP-change endpoint has been deprecated in favor of CSRF-protected WHMCS client area APIs (`csrf-token.php` + `api.php?action=net-reallocate`), this project uses Cloudflare's free tier to automate session persistence, CSRF token fetching, IP reallocation, and background status polling.
 
