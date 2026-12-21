@@ -121,3 +121,5 @@ This project is an unofficial tool for personal VPS management and has no affili
 ## License
 
 [MIT License](LICENSE)
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
